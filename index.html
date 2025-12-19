@@ -1,0 +1,351 @@
+<!-- 科技感个人网页 - 单页滚动结构 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘鑫磊 - 智能经济专业学生</title>
+    <!-- 外部资源CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-theme">
+    <!-- 顶部导航 -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="#" class="logo">刘鑫磊</a>
+            <ul class="nav-links">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#interests">兴趣</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#timeline">经历</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero区域 -->
+    <section id="hero" class="hero">
+        <div id="particles-js" class="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-up">
+                    <h1 class="hero-title">刘鑫磊</h1>
+                    <p class="hero-subtitle">武汉理工大学智能经济专业学生</p>
+                    <p class="hero-description">专注智能经济交叉领域学习，喜欢用数据视角分析问题，热爱生活中的体育、地理与历史</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary">查看作品</a>
+                        <a href="#contact" class="btn-secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
+                    <div class="hero-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">关于我</h2>
+            <div class="about-content">
+                <div class="about-info" data-aos="fade-right">
+                    <p>大家好，我是刘鑫磊，武汉理工大学2024级智能经济专业在读学生。专注智能经济交叉领域学习，喜欢用数据视角分析问题，也热爱生活中的体育、地理与历史，欢迎交流～</p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">1</div>
+                            <div class="stat-label">年级</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">项目数</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">技能</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">兴趣领域</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-avatar" data-aos="fade-left">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">专业能力</h2>
+            <div class="skills-grid">
+                <a href="skills/intelligent-modeling.html" class="skill-card-link">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="skill-title">智能经济建模</h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                            <span class="progress-text">80%</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="skills/data-analysis.html" class="skill-card-link">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="skill-title">数据分析工具</h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span class="progress-text">75%</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="skills/programming-fundamentals.html" class="skill-card-link">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="skill-title">编程基础</h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                            <span class="progress-text">70%</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="skills/economics-core.html" class="skill-card-link">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="skill-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 class="skill-title">经济学核心知识</h3>
+                        <div class="skill-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">85%</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 兴趣 -->
+    <section id="interests" class="section interests">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">兴趣爱好</h2>
+            <div class="interests-grid">
+                <a href="interests/football.html" class="interest-card-link">
+                    <div class="interest-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="interest-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h3 class="interest-title">足球</h3>
+                        <p class="interest-description">从小就热爱足球，常关注国内外足球赛事，喜欢分析球队战术和球员表现</p>
+                    </div>
+                </a>
+                <a href="interests/travel.html" class="interest-card-link">
+                    <div class="interest-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="interest-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3 class="interest-title">旅游</h3>
+                        <p class="interest-description">因热爱地理，喜欢到各地旅游，探索不同的自然景观和人文地标</p>
+                    </div>
+                </a>
+                <a href="interests/history.html" class="interest-card-link">
+                    <div class="interest-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="interest-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="interest-title">历史</h3>
+                        <p class="interest-description">偏爱中国古代史与世界近现代史，喜欢通过书籍、纪录片探索历史脉络</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目 -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">项目作品</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">智能经济建模</h3>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">数据分析</span>
+                            <span class="tag">机器学习</span>
+                        </div>
+                        <p class="project-description">智能经济交叉领域建模项目，使用数据视角分析经济问题</p>
+                        <a href="projects/intelligent-modeling.html" class="project-link">查看详情</a>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">数据分析工具</h3>
+                        <div class="project-tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Tableau</span>
+                        </div>
+                        <p class="project-description">使用数据分析工具进行数据可视化和分析的项目</p>
+                        <a href="projects/data-analysis.html" class="project-link">查看详情</a>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">编程基础</h3>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <p class="project-description">使用编程基础构建的网页和应用项目</p>
+                        <a href="projects/programming-fundamentals.html" class="project-link">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 经历时间线 -->
+    <section id="timeline" class="section timeline">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">经历时间线</h2>
+            <div class="timeline-container">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">武汉理工大学</h3>
+                        <p class="timeline-description">智能经济专业本科在读</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">高考</h3>
+                        <p class="timeline-description">考入武汉理工大学</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">高中</h3>
+                        <p class="timeline-description">开始接触经济学和编程</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">联系我</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3 class="contact-subtitle">联系方式</h3>
+                    <p class="contact-text">欢迎与我交流智能经济、数据分析、体育、地理与历史相关话题</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>liuxinlei@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>138-xxxx-xxxx</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>湖北武汉</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <h3 class="contact-subtitle">发送消息</h3>
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">姓名</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">邮箱</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">消息</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 刘鑫磊. 保留所有权利.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">关于我</a>
+                    <a href="#skills">技能</a>
+                    <a href="#projects">项目</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 外部资源JS -->
+    <script src="https://unpkg.com/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- 自定义脚本 -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>

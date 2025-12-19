@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能经济建模 - 刘鑫磊的个人空间</title>
+    <!-- 外部资源CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* 技能详情页特有样式 */
+        .skill-detail {
+            padding: 100px 0;
+        }
+        
+        .skill-header {
+            margin-bottom: 60px;
+        }
+        
+        .skill-content {
+            margin: 50px 0;
+        }
+        
+        .skill-features {
+            margin: 50px 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .feature-list li {
+            padding: 15px 0;
+            padding-left: 30px;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .btn-back {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    <!-- 顶部导航 -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">刘鑫磊</a>
+            <ul class="nav-links">
+                <li><a href="../index.html#hero" class="nav-link">首页</a></li>
+                <li><a href="../index.html#about" class="nav-link">关于我</a></li>
+                <li><a href="../index.html#skills" class="nav-link active">技能</a></li>
+                <li><a href="../index.html#interests" class="nav-link">兴趣</a></li>
+                <li><a href="../index.html#projects" class="nav-link">项目</a></li>
+                <li><a href="../index.html#timeline" class="nav-link">经历</a></li>
+                <li><a href="../index.html#contact" class="nav-link">联系</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 技能详情内容 -->
+    <main class="main-content">
+        <section class="section skill-detail">
+            <div class="container">
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+                
+                <!-- 技能头部 -->
+                <div class="skill-header" data-aos="fade-up">
+                    <div class="skill-icon" style="font-size: 5rem; color: var(--accent-primary); margin-bottom: 20px;">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h1 class="section-title">智能经济建模</h1>
+                    <div class="skill-meta">
+                        <div class="skill-progress" style="margin: 20px 0; max-width: 500px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                            <span class="progress-text" style="margin-left: 10px; color: var(--accent-primary); font-weight: 600;">80%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 技能概述 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="100">
+                    <h2>技能概述</h2>
+                    <p>智能经济建模是将机器学习和数据分析技术应用于经济领域的交叉学科，通过构建数学模型和算法，分析经济数据，预测经济趋势，为经济决策提供科学依据。</p>
+                    <p>掌握智能经济建模技能，能够使用Python、R等编程语言，结合机器学习库，构建各种经济预测模型，如线性回归、时间序列分析、决策树、随机森林等。</p>
+                </div>
+                
+                <!-- 技能特点 -->
+                <div class="skill-features" data-aos="fade-up" data-aos-delay="200">
+                    <h2>技能特点</h2>
+                    <ul class="feature-list">
+                        <li>掌握Python、R等编程语言在经济分析中的应用</li>
+                        <li>熟悉各种机器学习算法，如线性回归、决策树、随机森林等</li>
+                        <li>能够进行数据清洗、预处理和特征工程</li>
+                        <li>掌握数据可视化技术，能够生成直观的数据报告</li>
+                        <li>了解经济理论和模型，能够将理论与实践相结合</li>
+                        <li>能够构建和评估各种经济预测模型</li>
+                    </ul>
+                </div>
+                
+                <!-- 应用领域 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="300">
+                    <h2>应用领域</h2>
+                    <p>智能经济建模技能在多个领域有广泛的应用，包括：</p>
+                    <ul class="feature-list">
+                        <li>经济预测：预测GDP、通货膨胀率、失业率等经济指标</li>
+                        <li>金融分析：股票价格预测、风险评估、投资组合优化</li>
+                        <li>市场营销：消费者行为分析、市场趋势预测、产品定价</li>
+                        <li>供应链管理：需求预测、库存优化、物流规划</li>
+                        <li>政策分析：政策效果评估、政策模拟和预测</li>
+                    </ul>
+                </div>
+                
+                <!-- 学习资源 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="400">
+                    <h2>学习资源</h2>
+                    <ul class="feature-list">
+                        <li>《Python数据分析与挖掘实战》</li>
+                        <li>《计量经济学》</li>
+                        <li>《机器学习》（周志华）</li>
+                        <li>在线课程：Coursera《机器学习》、Udemy《Python for Data Science》</li>
+                        <li>开源项目：Kaggle上的经济数据分析项目</li>
+                    </ul>
+                </div>
+                
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-primary btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 刘鑫磊. 保留所有权利.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#about">关于我</a>
+                    <a href="../index.html#skills">技能</a>
+                    <a href="../index.html#projects">项目</a>
+                    <a href="../index.html#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 外部资源JS -->
+    <script src="https://unpkg.com/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- 自定义脚本 -->
+    <script src="../js/scripts.js"></script>
+    
+    <!-- 初始化AOS动画 -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>编程基础 - 刘鑫磊的个人空间</title>
+    <!-- 外部资源CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* 技能详情页特有样式 */
+        .skill-detail {
+            padding: 100px 0;
+        }
+        
+        .skill-header {
+            margin-bottom: 60px;
+        }
+        
+        .skill-content {
+            margin: 50px 0;
+        }
+        
+        .skill-features {
+            margin: 50px 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .feature-list li {
+            padding: 15px 0;
+            padding-left: 30px;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .btn-back {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    <!-- 顶部导航 -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">刘鑫磊</a>
+            <ul class="nav-links">
+                <li><a href="../index.html#hero" class="nav-link">首页</a></li>
+                <li><a href="../index.html#about" class="nav-link">关于我</a></li>
+                <li><a href="../index.html#skills" class="nav-link active">技能</a></li>
+                <li><a href="../index.html#interests" class="nav-link">兴趣</a></li>
+                <li><a href="../index.html#projects" class="nav-link">项目</a></li>
+                <li><a href="../index.html#timeline" class="nav-link">经历</a></li>
+                <li><a href="../index.html#contact" class="nav-link">联系</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 技能详情内容 -->
+    <main class="main-content">
+        <section class="section skill-detail">
+            <div class="container">
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+                
+                <!-- 技能头部 -->
+                <div class="skill-header" data-aos="fade-up">
+                    <div class="skill-icon" style="font-size: 5rem; color: var(--accent-primary); margin-bottom: 20px;">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h1 class="section-title">编程基础</h1>
+                    <div class="skill-meta">
+                        <div class="skill-progress" style="margin: 20px 0; max-width: 500px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%"></div>
+                            </div>
+                            <span class="progress-text" style="margin-left: 10px; color: var(--accent-primary); font-weight: 600;">70%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 技能概述 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="100">
+                    <h2>技能概述</h2>
+                    <p>编程基础是指掌握计算机编程的基本概念、语法和技术，包括HTML、CSS、JavaScript、Python等编程语言和技术。掌握编程基础，能够理解和编写简单的程序，解决实际问题，为进一步学习高级编程技术打下基础。</p>
+                    <p>编程基础是计算机科学的核心课程，也是智能经济专业学生的重要技能之一。通过学习编程基础，能够培养逻辑思维能力、问题解决能力和创新能力，为将来从事数据分析、人工智能、Web开发等工作做好准备。</p>
+                </div>
+                
+                <!-- 技能特点 -->
+                <div class="skill-features" data-aos="fade-up" data-aos-delay="200">
+                    <h2>技能特点</h2>
+                    <ul class="feature-list">
+                        <li>掌握HTML语法和网页结构设计</li>
+                        <li>熟悉CSS样式设计和布局技术</li>
+                        <li>了解JavaScript基本语法和DOM操作</li>
+                        <li>掌握Python基本语法和数据类型</li>
+                        <li>能够编写简单的程序和脚本</li>
+                        <li>了解编程思想和算法基础</li>
+                    </ul>
+                </div>
+                
+                <!-- 应用领域 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="300">
+                    <h2>应用领域</h2>
+                    <p>编程基础技能在多个领域有广泛的应用，包括：</p>
+                    <ul class="feature-list">
+                        <li>Web开发：创建网站和Web应用</li>
+                        <li>数据分析：处理和分析数据</li>
+                        <li>人工智能：开发智能算法和模型</li>
+                        <li>移动应用开发：创建手机应用</li>
+                        <li>游戏开发：设计和开发游戏</li>
+                        <li>科学计算：解决科学和工程问题</li>
+                    </ul>
+                </div>
+                
+                <!-- 学习资源 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="400">
+                    <h2>学习资源</h2>
+                    <ul class="feature-list">
+                        <li>《HTML与CSS：设计与构建网站》</li>
+                        <li>《JavaScript高级程序设计》</li>
+                        <li>《Python编程：从入门到实践》</li>
+                        <li>在线课程：Coursera《HTML, CSS, and JavaScript for Web Developers》、Udemy《Python Bootcamp》</li>
+                        <li>编程练习：LeetCode、HackerRank、Codewars</li>
+                        <li>开源项目：GitHub上的入门级项目</li>
+                    </ul>
+                </div>
+                
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-primary btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 刘鑫磊. 保留所有权利.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#about">关于我</a>
+                    <a href="../index.html#skills">技能</a>
+                    <a href="../index.html#projects">项目</a>
+                    <a href="../index.html#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 外部资源JS -->
+    <script src="https://unpkg.com/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- 自定义脚本 -->
+    <script src="../js/scripts.js"></script>
+    
+    <!-- 初始化AOS动画 -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

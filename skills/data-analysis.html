@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据分析工具 - 刘鑫磊的个人空间</title>
+    <!-- 外部资源CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* 技能详情页特有样式 */
+        .skill-detail {
+            padding: 100px 0;
+        }
+        
+        .skill-header {
+            margin-bottom: 60px;
+        }
+        
+        .skill-content {
+            margin: 50px 0;
+        }
+        
+        .skill-features {
+            margin: 50px 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .feature-list li {
+            padding: 15px 0;
+            padding-left: 30px;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-primary);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .btn-back {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    <!-- 顶部导航 -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">刘鑫磊</a>
+            <ul class="nav-links">
+                <li><a href="../index.html#hero" class="nav-link">首页</a></li>
+                <li><a href="../index.html#about" class="nav-link">关于我</a></li>
+                <li><a href="../index.html#skills" class="nav-link active">技能</a></li>
+                <li><a href="../index.html#interests" class="nav-link">兴趣</a></li>
+                <li><a href="../index.html#projects" class="nav-link">项目</a></li>
+                <li><a href="../index.html#timeline" class="nav-link">经历</a></li>
+                <li><a href="../index.html#contact" class="nav-link">联系</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 技能详情内容 -->
+    <main class="main-content">
+        <section class="section skill-detail">
+            <div class="container">
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+                
+                <!-- 技能头部 -->
+                <div class="skill-header" data-aos="fade-up">
+                    <div class="skill-icon" style="font-size: 5rem; color: var(--accent-primary); margin-bottom: 20px;">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h1 class="section-title">数据分析工具</h1>
+                    <div class="skill-meta">
+                        <div class="skill-progress" style="margin: 20px 0; max-width: 500px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span class="progress-text" style="margin-left: 10px; color: var(--accent-primary); font-weight: 600;">75%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 技能概述 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="100">
+                    <h2>技能概述</h2>
+                    <p>数据分析工具是用于收集、处理、分析和可视化数据的软件和技术，包括Excel、SQL、Tableau、Python等。掌握数据分析工具，能够高效地处理和分析大量数据，生成数据报告和可视化图表，为决策提供数据支持。</p>
+                    <p>数据分析工具广泛应用于各个领域，如商业分析、金融分析、市场营销、科学研究等。不同的数据分析工具具有不同的特点和优势，需要根据具体需求选择合适的工具。</p>
+                </div>
+                
+                <!-- 技能特点 -->
+                <div class="skill-features" data-aos="fade-up" data-aos-delay="200">
+                    <h2>技能特点</h2>
+                    <ul class="feature-list">
+                        <li>掌握Excel高级功能，如函数、数据透视表、图表制作等</li>
+                        <li>熟悉SQL语言，能够进行数据查询、更新、删除等操作</li>
+                        <li>掌握Tableau等数据可视化工具，能够创建各种交互式图表和仪表板</li>
+                        <li>了解Python数据分析库，如Pandas、NumPy、Matplotlib等</li>
+                        <li>能够进行数据清洗、数据转换、数据建模等操作</li>
+                        <li>掌握数据可视化设计原则，能够创建清晰、直观的数据图表</li>
+                    </ul>
+                </div>
+                
+                <!-- 应用领域 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="300">
+                    <h2>应用领域</h2>
+                    <p>数据分析工具在多个领域有广泛的应用，包括：</p>
+                    <ul class="feature-list">
+                        <li>商业分析：销售分析、市场分析、客户分析等</li>
+                        <li>金融分析：风险评估、投资分析、财务分析等</li>
+                        <li>市场营销：用户行为分析、广告效果分析、市场趋势预测等</li>
+                        <li>科学研究：实验数据分析、统计分析、数据可视化等</li>
+                        <li>运营管理：供应链分析、生产效率分析、成本分析等</li>
+                    </ul>
+                </div>
+                
+                <!-- 学习资源 -->
+                <div class="skill-content" data-aos="fade-up" data-aos-delay="400">
+                    <h2>学习资源</h2>
+                    <ul class="feature-list">
+                        <li>《Excel 2021 高级应用》</li>
+                        <li>《SQL必知必会》</li>
+                        <li>《Tableau数据可视化实战》</li>
+                        <li>《利用Python进行数据分析》</li>
+                        <li>在线课程：Coursera《数据分析专项课程》、Udemy《SQL for Data Analysis》</li>
+                        <li>实践项目：Kaggle数据分析竞赛、个人数据分析项目等</li>
+                    </ul>
+                </div>
+                
+                <!-- 返回按钮 -->
+                <a href="../index.html#skills" class="btn-primary btn-back"><i class="fas fa-arrow-left"></i> 返回技能列表</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 刘鑫磊. 保留所有权利.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#about">关于我</a>
+                    <a href="../index.html#skills">技能</a>
+                    <a href="../index.html#projects">项目</a>
+                    <a href="../index.html#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 外部资源JS -->
+    <script src="https://unpkg.com/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- 自定义脚本 -->
+    <script src="../js/scripts.js"></script>
+    
+    <!-- 初始化AOS动画 -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
